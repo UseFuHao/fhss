@@ -1,0 +1,5 @@
+Package: fhss
+Version: 1.0.0
+Architecture: aarch64
+Maintainer: UseFuHao <937750909@qq.com>
+Description: A fast C++ tool for Termux users
